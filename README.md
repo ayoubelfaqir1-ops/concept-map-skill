@@ -9,11 +9,19 @@ Ask your AI agent for *"a concept map of Spring Security"* (or Kafka, Docker, JW
 ![Codex](https://img.shields.io/badge/Codex-supported-111111)
 ![Antigravity](https://img.shields.io/badge/Antigravity-supported-4285f4)
 
-**[⚡ Quick start](#quick-start-1-minute)** · **[▶️ Live demo](https://ayoubelfaqir1-ops.github.io/concept-map-skill/examples/aws-deploy.html)** · **[🎨 The 8 styles](#the-8-styles)** · **[❓ Help](#troubleshooting)**
+**[▶️ Live demo](https://ayoubelfaqir1-ops.github.io/concept-map-skill/examples/aws-deploy.html)** · **[🎨 The 8 styles](#the-8-styles)** · **[❓ Help](#troubleshooting)**
+
+<p align="center"><b>⬇️ Install for:</b>&nbsp;
+<img src="assets/icons/claude.svg" height="20" align="center" alt=""> <a href="#install-claude"><b>Claude</b></a> &nbsp;·&nbsp;
+<img src="assets/icons/claudecode.svg" height="20" align="center" alt=""> <a href="#install-claude-code"><b>Claude Code</b></a> &nbsp;·&nbsp;
+<img src="assets/icons/codex.svg" height="20" align="center" alt=""> <a href="#install-codex"><b>Codex</b></a> &nbsp;·&nbsp;
+<img src="assets/icons/antigravity.svg" height="20" align="center" alt=""> <a href="#install-antigravity"><b>Antigravity</b></a> &nbsp;·&nbsp;
+<img src="assets/icons/geminicli.svg" height="20" align="center" alt=""> <a href="#install-gemini-cli"><b>Gemini CLI</b></a> &nbsp;·&nbsp;
+<a href="#install-other-agents"><b>Other agents</b></a></p>
 
 [![Demo: Deploy Spring Boot + Angular on AWS, step by step, then switching styles](assets/demo.gif)](https://ayoubelfaqir1-ops.github.io/concept-map-skill/examples/aws-deploy.html)
 
-*Demo: [Deploy Spring Boot + Angular on AWS](https://ayoubelfaqir1-ops.github.io/concept-map-skill/examples/aws-deploy.html), 15 steps. Open it, press → to walk through, and try the style dropdown.*
+*Demo: [Deploy Spring Boot + Angular on AWS](https://ayoubelfaqir1-ops.github.io/concept-map-skill/examples/aws-deploy.html), 15 steps. Open it, press → to walk through, and try the style dropdown. [Watch the HD video](assets/demo.mp4).*
 
 ## What you get
 
@@ -26,34 +34,100 @@ Ask your AI agent for *"a concept map of Spring Security"* (or Kafka, Docker, JW
 
 ---
 
-## Quick start (1 minute)
+## Install
+
+Pick your tool. Each one takes about a minute. Run the same command again later to **update**.
+
+| Your tool | Windows (PowerShell) | macOS / Linux | Then call it with |
+|---|---|---|---|
+| <img src="assets/icons/claude.svg" height="20" align="center" alt=""> [Claude apps (claude.ai, desktop, mobile)](#install-claude) | upload a ZIP | upload a ZIP | just ask, or `/concept-map` |
+| <img src="assets/icons/claudecode.svg" height="20" align="center" alt=""> [Claude Code](#install-claude-code) | one command | one command | `/concept-map` |
+| <img src="assets/icons/codex.svg" height="20" align="center" alt=""> [Codex](#install-codex) | one command | one command | `$concept-map` |
+| <img src="assets/icons/antigravity.svg" height="20" align="center" alt=""> [Antigravity](#install-antigravity) | one command | one command | `/concept-map` |
+| <img src="assets/icons/geminicli.svg" height="20" align="center" alt=""> [Gemini CLI](#install-gemini-cli) | one command | one command | just ask |
+| [Other agents](#install-other-agents) | copy a folder | copy a folder | just ask |
+
+<a id="install-claude"></a>
+
+### Claude apps <img src="assets/icons/claude.svg" height="22" align="center" alt="">
+For claude.ai, the Claude desktop app and the mobile app. No command needed.
+1. Download **[`concept-map.zip`](https://github.com/ayoubelfaqir1-ops/concept-map-skill/raw/main/concept-map.zip)**.
+2. In Claude, open **Customize → Skills** and upload the ZIP.
+3. Make sure code execution is turned on (skills need it).
+4. Start a new chat and ask: *"make me a concept map of …"*
+
+<a id="install-claude-code"></a>
+
+### Claude Code <img src="assets/icons/claudecode.svg" height="22" align="center" alt="">
+**Windows (PowerShell)**
+```powershell
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.ps1))) claude-code
+```
+**macOS / Linux**
+```bash
+curl -fsSL https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.sh | bash -s claude-code
+```
+Installs into `~/.claude/skills/concept-map`. Start Claude Code and type `/concept-map` followed by your topic.
+
+<a id="install-codex"></a>
+
+### Codex <img src="assets/icons/codex.svg" height="22" align="center" alt="">
+**Windows (PowerShell)**
+```powershell
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.ps1))) codex
+```
+**macOS / Linux**
+```bash
+curl -fsSL https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.sh | bash -s codex
+```
+Installs into `~/.agents/skills/concept-map`. Restart Codex, then type `$concept-map` followed by your topic.
+
+<a id="install-antigravity"></a>
+
+### Antigravity <img src="assets/icons/antigravity.svg" height="22" align="center" alt="">
+**Windows (PowerShell)**
+```powershell
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.ps1))) antigravity
+```
+**macOS / Linux**
+```bash
+curl -fsSL https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.sh | bash -s antigravity
+```
+Installs into `~/.gemini/config/skills/concept-map`. Start a **new** conversation and type `/concept-map` followed by your topic. The map is saved in a `concept-maps` folder and opens in your browser by itself.
+
+<a id="install-gemini-cli"></a>
+
+### Gemini CLI <img src="assets/icons/geminicli.svg" height="22" align="center" alt="">
+**Windows (PowerShell)**
+```powershell
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.ps1))) gemini-cli
+```
+**macOS / Linux**
+```bash
+curl -fsSL https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.sh | bash -s gemini-cli
+```
+Installs into `~/.gemini/skills/concept-map`. In Gemini CLI, run `/skills reload`, then ask for a concept map.
+
+<a id="install-other-agents"></a>
+
+### Other agents
+Any agent that supports Agent Skills. The command installs into `~/.agents/skills/concept-map`, which many tools read:
+```powershell
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.ps1))) agents
+```
+```bash
+curl -fsSL https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.sh | bash -s agents
+```
+If your tool uses another folder, copy the `concept-map` folder there yourself (see [Manual install](#manual-install)).
+
+**Options:** add `--project` (macOS/Linux) or `-Project` (Windows) to install only in the current project. To remove: `--uninstall` / `-Uninstall`.
+
+---
+
+## Quick start
 
 ### 1. Install
-
-Pick your tool and run **one** command.
-
-**Windows (PowerShell)**
-
-| Tool | Command |
-|---|---|
-| Antigravity | `& ([scriptblock]::Create((irm https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.ps1))) antigravity` |
-| Claude Code | `& ([scriptblock]::Create((irm https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.ps1))) claude-code` |
-| Codex | `& ([scriptblock]::Create((irm https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.ps1))) codex` |
-
-**macOS / Linux**
-
-| Tool | Command |
-|---|---|
-| Antigravity | `curl -fsSL https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.sh \| bash -s antigravity` |
-| Claude Code | `curl -fsSL https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.sh \| bash -s claude-code` |
-| Codex | `curl -fsSL https://raw.githubusercontent.com/ayoubelfaqir1-ops/concept-map-skill/main/install.sh \| bash -s codex` |
-
-Also available: `gemini-cli`, and `agents` for any other tool that reads `~/.agents/skills`. Add `--project` (macOS/Linux) or `-Project` (Windows) to install only in the current project. Run the same command again to **update**.
-
-**Claude apps (claude.ai, desktop, mobile)**: no command needed.
-1. Download [`concept-map.zip`](concept-map.zip).
-2. In Claude, open **Customize → Skills** and upload it.
-3. Make sure code execution is on.
+Follow the steps for your tool [above](#install).
 
 ### 2. Ask for your first map
 
@@ -203,6 +277,7 @@ Ideas and fixes are welcome: open an issue or a pull request.
 
 - Hand-drawn rendering: [Rough.js](https://roughjs.com) (MIT). Line icons: [Lucide](https://lucide.dev) (ISC).
 - Colour icons via [Iconify](https://iconify.design): [Fluent UI](https://github.com/microsoft/fluentui-system-icons) (MIT), [Flat Color Icons](https://github.com/icons8/flat-color-icons) (MIT), [Devicon](https://devicon.dev) (MIT), [Streamline](https://www.streamlinehq.com) (CC BY 4.0).
+- Tool logos in this README: [LobeHub Icons](https://github.com/lobehub/lobe-icons) (MIT). Claude, Codex, Antigravity and Gemini are trademarks of their owners, shown only to name the tools.
 - Fonts from Google Fonts: Architects Daughter, Nunito, Space Grotesk, Caveat, Kalam, Inter, Inter Tight, Poppins, Patrick Hand, Cabin Sketch, IBM Plex Sans, JetBrains Mono.
 
 Made by **Ayoub El Faqir**: [LinkedIn](https://www.linkedin.com/in/ayoub-elfaqir-27b40b386/) | [GitHub](https://github.com/ayoubelfaqir1-ops)
